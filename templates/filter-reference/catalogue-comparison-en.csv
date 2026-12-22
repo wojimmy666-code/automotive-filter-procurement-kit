@@ -1,0 +1,14 @@
+﻿section,field,reference_1,reference_2,record,status,source,version
+reference,Media category,Particulate,Activated carbon,,catalogue_value,https://www.mann-filter.com/de-de/katalog/suchergebnisse/produkt.html/cu2345_mann-filter.html | https://www.mann-filter.com/de-de/katalog/suchergebnisse/produkt.html/cuk2345_mann-filter.html,2026-11-04
+reference,Length A / mm,222,221,,catalogue_value,https://www.mann-filter.com/de-de/katalog/suchergebnisse/produkt.html/cu2345_mann-filter.html | https://www.mann-filter.com/de-de/katalog/suchergebnisse/produkt.html/cuk2345_mann-filter.html,2026-11-04
+reference,Width B / mm,200,201,,catalogue_value,https://www.mann-filter.com/de-de/katalog/suchergebnisse/produkt.html/cu2345_mann-filter.html | https://www.mann-filter.com/de-de/katalog/suchergebnisse/produkt.html/cuk2345_mann-filter.html,2026-11-04
+reference,Height H / mm,30,30,,catalogue_value,https://www.mann-filter.com/de-de/katalog/suchergebnisse/produkt.html/cu2345_mann-filter.html | https://www.mann-filter.com/de-de/katalog/suchergebnisse/produkt.html/cuk2345_mann-filter.html,2026-11-04
+worksheet,Full reference and catalogue access date,,,,pending_verification,,2026-11-04
+worksheet,Catalogue URL and vehicle / market / year,,,,pending_verification,,2026-11-04
+worksheet,OE cross-reference and source (not automatic equivalence),,,,pending_verification,,2026-11-04
+worksheet,"Dimension axes, frame, perimeter seal and drawing revision",,,,pending_verification,,2026-11-04
+worksheet,"Sample ID, measurement method and measured values",,,,pending_verification,,2026-11-04
+worksheet,"Report sample, method, airflow and loading conditions",,,,pending_verification,,2026-11-04
+worksheet,Conclusion: pending / confirmed scope / reviewer / date,,,,pending_verification,,2026-11-04
+limitations,"Dimensions are manufacturer catalogue values, not HDASHER measurements, manufacturing tolerances, performance comparisons or fitment approvals. Shared digits do not establish interchangeability.",,,,,,2026-11-04
+reuse,"The HDASHER-authored checklist text and tables may be reproduced with this title, HDASHER credit, version date, page URL and limitations intact. Third-party photographs, trademarks, manuals and test reports are excluded. No brand endorsement is implied.",,,,,https://www.dasherfilter.com/guides/activated-carbon-vs-particulate-cabin-filters/,2026-11-04

@@ -1,0 +1,29 @@
+UP / AIR FLOW installation checklist
+HDASHER | 2026-11-04 | v1.0
+
+A general training checklist, not a replacement for instructions for the exact vehicle and filter. There is no universal up-or-down direction.
+
+Check | Basis for the decision
+UP | Identifies the installed top of the specified part.
+AIR FLOW | Follows air through the filter. Do not treat UP and AIR FLOW as the same instruction.
+Installation evidence | Use the exact part instructions and vehicle service information. Record the source. The previous installation alone is not proof.
+Final check | Check the frame, seal and cover against the instructions. Stop and investigate gaps, deformation or conflicting markings.
+
+Identify the complete marking, then confirm the air path from application-specific information. Do not guess from an unlabelled arrow.
+
+Verification fields
+- Vehicle / year / market / HVAC variant
+- Full filter reference / sample ID
+- Arrow and adjacent wording (record exactly)
+- Instruction URL, page and revision
+- Confirmed air path and its source
+- Frame, seal and cover inspection result
+- Open question / reviewer / date
+
+The HDASHER-authored checklist text and tables may be reproduced with this title, HDASHER credit, version date, page URL and limitations intact. Third-party photographs, trademarks, manuals and test reports are excluded. No brand endorsement is implied.
+
+https://www.dasherfilter.com/guides/cabin-filter-airflow-arrow/
+
+Sources (accessed 2026-11-04)
+FRAM - cabin-filter airflow direction
+https://www.fram.com/vehicle-maintenance-center/post/cabin-air-filter-air-flow-direction

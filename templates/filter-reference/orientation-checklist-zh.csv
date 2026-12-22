@@ -1,0 +1,14 @@
+﻿section,field,reference_1,reference_2,record,status,source,version
+reference,UP,表示指定零件安装后的上方。,,,general_instruction,https://www.fram.com/vehicle-maintenance-center/post/cabin-air-filter-air-flow-direction,2026-11-04
+reference,AIR FLOW,沿空气穿过滤芯的方向；不能把“UP”和“AIR FLOW”当作同义词。,,,general_instruction,https://www.fram.com/vehicle-maintenance-center/post/cabin-air-filter-air-flow-direction,2026-11-04
+reference,安装依据,核对完整型号及对应车辆维修资料，记录来源。旧滤芯方向本身不是正确安装的证明。,,,general_instruction,https://www.fram.com/vehicle-maintenance-center/post/cabin-air-filter-air-flow-direction,2026-11-04
+reference,完成检查,确认边框、密封和盖板按说明就位；出现间隙、变形或标识冲突时先停止并核实。,,,general_instruction,https://www.fram.com/vehicle-maintenance-center/post/cabin-air-filter-air-flow-direction,2026-11-04
+worksheet,车辆 / 年份 / 市场 / 空调系统版本,,,,pending_verification,,2026-11-04
+worksheet,完整滤芯料号 / 样品编号,,,,pending_verification,,2026-11-04
+worksheet,箭头与旁边文字（逐字记录）,,,,pending_verification,,2026-11-04
+worksheet,车辆或滤芯安装说明网址、页码与版本,,,,pending_verification,,2026-11-04
+worksheet,已确认的空气路径及来源,,,,pending_verification,,2026-11-04
+worksheet,边框、密封、盖板检查结果,,,,pending_verification,,2026-11-04
+worksheet,未解决事项 / 核查人 / 日期,,,,pending_verification,,2026-11-04
+limitations,通用教学核查资料，不替代具体车型和滤芯的安装说明。没有所有车型统一朝上或朝下的规则。,,,,,,2026-11-04
+reuse,可转载本资料中 HDASHER 原创核查文字与表格；请保留标题、HDASHER、版本日期、网址和适用限制。许可不包含其他品牌照片、商标、说明书或测试报告；不表示品牌认可。,,,,,https://www.dasherfilter.com/zh-cn/guides/cabin-filter-airflow-arrow/,2026-11-04

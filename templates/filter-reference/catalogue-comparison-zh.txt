@@ -1,0 +1,31 @@
+CU 2345 / CUK 2345 目录对照与核查表
+HDASHER | 2026-11-04 | v1.0
+
+尺寸来自厂家目录，不是 HDASHER 实测、制造公差、性能比较或适配确认。相同数字后缀不代表可以互换。
+
+目录字段 | CU 2345 | CUK 2345
+滤材类别 | 颗粒型 | 活性炭型
+长度 A / mm | 222 | 221
+宽度 B / mm | 200 | 201
+高度 H / mm | 30 | 30
+
+用完整料号记录供应商报价。尺寸相近时仍需核对车型、边框、密封和安装资料；两款目录均未在此进行样品实测。
+
+核查记录项目
+- 完整料号与目录查询日期
+- 目录网址与车型 / 市场 / 年份记录
+- OE 交叉号及其来源（不自动判等效）
+- 尺寸轴向、边框、周边密封及图纸版本
+- 样品编号、测量方法及实际测量值
+- 性能报告的样品、方法、风量与加载条件
+- 结论：待核 / 已确认范围 / 核查人 / 日期
+
+可转载本资料中 HDASHER 原创核查文字与表格；请保留标题、HDASHER、版本日期、网址和适用限制。许可不包含其他品牌照片、商标、说明书或测试报告；不表示品牌认可。
+
+https://www.dasherfilter.com/zh-cn/guides/activated-carbon-vs-particulate-cabin-filters/
+
+Sources (accessed 2026-11-04)
+MANN-FILTER CU 2345 - official catalogue
+https://www.mann-filter.com/de-de/katalog/suchergebnisse/produkt.html/cu2345_mann-filter.html
+MANN-FILTER CUK 2345 - official catalogue
+https://www.mann-filter.com/de-de/katalog/suchergebnisse/produkt.html/cuk2345_mann-filter.html

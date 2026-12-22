@@ -1,0 +1,31 @@
+CU 2345 / CUK 2345 catalogue comparison
+HDASHER | 2026-11-04 | v1.0
+
+Dimensions are manufacturer catalogue values, not HDASHER measurements, manufacturing tolerances, performance comparisons or fitment approvals. Shared digits do not establish interchangeability.
+
+Catalogue field | CU 2345 | CUK 2345
+Media category | Particulate | Activated carbon
+Length A / mm | 222 | 221
+Width B / mm | 200 | 201
+Height H / mm | 30 | 30
+
+Keep the full reference on the quotation. Similar dimensions still require application, frame, seal and installation checks. Neither part has been sample-tested for this worksheet.
+
+Verification fields
+- Full reference and catalogue access date
+- Catalogue URL and vehicle / market / year
+- OE cross-reference and source (not automatic equivalence)
+- Dimension axes, frame, perimeter seal and drawing revision
+- Sample ID, measurement method and measured values
+- Report sample, method, airflow and loading conditions
+- Conclusion: pending / confirmed scope / reviewer / date
+
+The HDASHER-authored checklist text and tables may be reproduced with this title, HDASHER credit, version date, page URL and limitations intact. Third-party photographs, trademarks, manuals and test reports are excluded. No brand endorsement is implied.
+
+https://www.dasherfilter.com/guides/activated-carbon-vs-particulate-cabin-filters/
+
+Sources (accessed 2026-11-04)
+MANN-FILTER CU 2345 - official catalogue
+https://www.mann-filter.com/de-de/katalog/suchergebnisse/produkt.html/cu2345_mann-filter.html
+MANN-FILTER CUK 2345 - official catalogue
+https://www.mann-filter.com/de-de/katalog/suchergebnisse/produkt.html/cuk2345_mann-filter.html
