@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Automotive Filter Cross-Reference Lookup | HDASHER</title>
+  <meta name="description" content="Look up automotive filters by OE or aftermarket code in six languages. Browse vehicle catalogues and download HDASHER cross-reference CSVs.">
+  <link rel="canonical" href="https://wojimmy666-code.github.io/automotive-filter-procurement-kit/">
+  <style>
+    :root {
+      --ink: #202522;
+      --paper: #f5f4f0;
+      --green: #1f5a44;
+      --line: #d4d8d3;
+      font: 100%/1.5 system-ui, sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+    }
+    body, h1, h2, h3, ul, dl, dd, p { margin: 0; }
+    main, footer, header nav { width: min(92%, 74rem); margin: auto; }
+    header { background: var(--ink); color: white; }
+    nav, .toolbar, .filters, .status, .directory { display: flex; flex-wrap: wrap; gap: .75rem; }
+    nav, .toolbar, .status { align-items: center; justify-content: space-between; }
+    nav { padding: 1rem 0; }
+    nav strong { letter-spacing: .12em; }
+    a { color: var(--green); text-underline-offset: .2em; }
+    nav a { color: white; }
+    h1 { font-size: clamp(1.65rem, 4vw, 2.6rem); line-height: 1.15; letter-spacing: -.035em; }
+    .toolbar { margin: 2rem 0 1rem; }
+    label, button, select { font: inherit; font-size: .9rem; }
+    button, select {
+      padding: .45rem .75rem;
+      border: 1px solid #a6b0a9;
+      border-radius: .3rem;
+      background: white;
+      color: var(--ink);
+      cursor: pointer;
+    }
+    button:hover, button[aria-pressed="true"] { color: white; background: var(--green); border-color: var(--green); }
+    :focus-visible { outline: 3px solid #bf7124; outline-offset: 3px; }
+    .filters { gap: .4rem; margin-bottom: 1rem; }
+    .status { padding: .85rem 1rem; background: var(--green); color: white; border-radius: .4rem .4rem 0 0; }
+    dl { display: flex; flex-wrap: wrap; gap: .5rem 1.6rem; }
+    dl div { display: flex; flex-direction: column-reverse; }
+    dt, #source { font-size: .82rem; }
+    dd { font-size: 1.25rem; font-weight: 650; font-variant-numeric: tabular-nums; }
+    iframe { display: block; width: 100%; height: 42rem; border: 0; background: white; }
+    aside { padding: 1rem; background: #e6ebe6; font-size: .95rem; }
+    h2 { margin: 2rem 0 1rem; }
+    .directory { align-items: start; gap: 1.5rem; }
+    .directory section { flex: 1 1 18rem; }
+    h3 { font-size: 1.05rem; padding-bottom: .65rem; border-bottom: 2px solid var(--green); }
+    ul { list-style: none; padding: 0; }
+    li { display: flex; justify-content: space-between; gap: .5rem; padding: .65rem 0; border-bottom: 1px solid var(--line); }
+    li a:last-child { font-weight: 600; font-size: .85rem; }
+    footer { padding: 2rem 0; font-size: .9rem; }
+    footer p { margin-top: .75rem; }
+    @media (max-width: 40rem) {
+      .toolbar { margin-top: 1.25rem; }
+      dl { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; width: 100%; }
+      iframe { height: 48rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav aria-label="Main">
+      <strong>HDASHER</strong>
+      <a href="#directory">Catalogues &amp; CSVs</a>
+      <a href="https://www.dasherfilter.com/lookup/">Full lookup</a>
+    </nav>
+  </header>
+  <main>
+    <div class="toolbar">
+      <h1>Filter cross-reference lookup</h1>
+      <label>Widget language
+        <select id="language">
+          <option value="en">English</option>
+          <option value="es">Espa?ol</option>
+          <option value="ru">???????</option>
+          <option value="ar">???????</option>
+          <option value="zh-CN">????</option>
+          <option value="zh-Hant">????</option>
+        </select>
+      </label>
+    </div>
+    <div class="filters" role="group" aria-label="Quick brand filters">
+          <button type="button" aria-pressed="true" value="">All</button>
+          <button type="button" aria-pressed="false" value="BYD">BYD</button>
+          <button type="button" aria-pressed="false" value="MG">MG</button>
+          <button type="button" aria-pressed="false" value="Chery">Chery</button>
+          <button type="button" aria-pressed="false" value="Geely">Geely</button>
+          <button type="button" aria-pressed="false" value="Toyota">Toyota</button>
+          <button type="button" aria-pressed="false" value="Honda">Honda</button>
+          <button type="button" aria-pressed="false" value="Mercedes-Benz">Mercedes-Benz</button>
+          <button type="button" aria-pressed="false" value="BMW">BMW</button>
+          <button type="button" aria-pressed="false" value="Tesla">Tesla</button>
+          <button type="button" aria-pressed="false" value="MAHLE">MAHLE</button>
+          <button type="button" aria-pressed="false" value="MANN-FILTER">MANN-FILTER</button>
+    </div>
+    <div class="status">
+      <dl>
+        <div><dt>SKUs</dt><dd id="skus">1,014</dd></div>
+        <div><dt>Photos</dt><dd id="photos">1,011</dd></div>
+        <div><dt>Cross-refs</dt><dd id="refs">3,316</dd></div>
+        <div><dt>CSVs</dt><dd id="csvs">32</dd></div>
+        <div><dt>JSON endpoints</dt><dd id="json">30</dd></div>
+      </dl>
+      <span id="source" role="status">Catalog snapshot</span>
+    </div>
+    <iframe id="lookup-frame" src="https://www.dasherfilter.com/embed/lookup/?lang=en" title="HDASHER OE and aftermarket filter lookup"></iframe>
+    <aside>HDASHER is an independent manufacturer. OE and aftermarket references are for catalogue lookup only. Verify dimensions, sealing and fit on a physical sample for the exact vehicle before production.</aside>
+
+    <h2 id="directory">Catalogues &amp; CSV downloads</h2>
+    <div class="directory">
+      <section>
+        <h3>Aftermarket cross-references</h3>
+        <ul>
+          <li><a href="https://www.dasherfilter.com/products/oe-reference-catalogue/cross-reference/mann-filter/">MANN-FILTER</a> <a href="https://www.dasherfilter.com/resources/oe-reference/cross-reference-mann-filter.csv" aria-label="MANN-FILTER CSV">CSV</a></li>
+          <li><a href="https://www.dasherfilter.com/products/oe-reference-catalogue/cross-reference/mahle/">MAHLE</a> <a href="https://www.dasherfilter.com/resources/oe-reference/cross-reference-mahle.csv" aria-label="MAHLE CSV">CSV</a></li>
+          <li><a href="https://www.dasherfilter.com/products/oe-reference-catalogue/cross-reference/bosch/">BOSCH</a> <a href="https://www.dasherfilter.com/resources/oe-reference/cross-reference-bosch.csv" aria-label="BOSCH CSV">CSV</a></li>
+          <li><a href="https://www.dasherfilter.com/products/oe-reference-catalogue/cross-reference/hengst/">HENGST</a> <a href="https://www.dasherfilter.com/resources/oe-reference/cross-reference-hengst.csv" aria-label="HENGST CSV">CSV</a></li>
+          <li><a href="https://www.dasherfilter.com/products/oe-reference-catalogue/cross-reference/sofima/">SOFIMA</a> <a href="https://www.dasherfilter.com/resources/oe-reference/cross-reference-sofima.csv" aria-label="SOFIMA CSV">CSV</a></li>
+        </ul>
+      </section>
+      <section>
+        <h3>Vehicle wholesale programs</h3>
+        <ul>
+          <li><a href="https://www.dasherfilter.com/products/vehicle-programs/byd-ev-hybrid/">BYD EV &amp; Hybrid</a> <a href="https://www.dasherfilter.com/resources/oe-reference/byd-ev-hybrid.csv" aria-label="BYD EV &amp; Hybrid CSV">CSV</a></li>
+          <li><a href="https://www.dasherfilter.com/products/vehicle-programs/toyota-honda/">Toyota &amp; Honda</a> <a href="https://www.dasherfilter.com/resources/oe-reference/toyota-honda.csv" aria-label="Toyota &amp; Honda CSV">CSV</a></li>
+          <li><a href="https://www.dasherfilter.com/products/vehicle-programs/mg-chery-geely/">MG, Chery &amp; Geely</a> <a href="https://www.dasherfilter.com/resources/oe-reference/mg-chery-geely.csv" aria-label="MG, Chery &amp; Geely CSV">CSV</a></li>
+          <li><a href="https://www.dasherfilter.com/products/vehicle-programs/german-vw-bba/">German VW &amp; BBA</a> <a href="https://www.dasherfilter.com/resources/oe-reference/german-vw-bba.csv" aria-label="German VW &amp; BBA CSV">CSV</a></li>
+          <li><a href="https://www.dasherfilter.com/products/vehicle-programs/hyundai-kia/">Hyundai &amp; Kia</a> <a href="https://www.dasherfilter.com/resources/oe-reference/hyundai-kia.csv" aria-label="Hyundai &amp; Kia CSV">CSV</a></li>
+        </ul>
+      </section>
+      <section>
+        <h3>Vehicle brand catalogues</h3>
+        <ul>
+          <li><a href="https://www.dasherfilter.com/products/oe-reference-catalogue/mercedes-benz/">Mercedes-Benz</a> <a href="https://www.dasherfilter.com/resources/oe-reference/mercedes-benz.csv" aria-label="Mercedes-Benz CSV">CSV</a></li>
+          <li><a href="https://www.dasherfilter.com/products/oe-reference-catalogue/bmw/">BMW</a> <a href="https://www.dasherfilter.com/resources/oe-reference/bmw.csv" aria-label="BMW CSV">CSV</a></li>
+          <li><a href="https://www.dasherfilter.com/products/oe-reference-catalogue/toyota/">Toyota</a> <a href="https://www.dasherfilter.com/resources/oe-reference/toyota.csv" aria-label="Toyota CSV">CSV</a></li>
+          <li><a href="https://www.dasherfilter.com/products/oe-reference-catalogue/audi/">Audi</a> <a href="https://www.dasherfilter.com/resources/oe-reference/audi.csv" aria-label="Audi CSV">CSV</a></li>
+          <li><a href="https://www.dasherfilter.com/products/oe-reference-catalogue/volkswagen/">Volkswagen</a> <a href="https://www.dasherfilter.com/resources/oe-reference/volkswagen.csv" aria-label="Volkswagen CSV">CSV</a></li>
+          <li><a href="https://www.dasherfilter.com/products/oe-reference-catalogue/hyundai/">Hyundai</a> <a href="https://www.dasherfilter.com/resources/oe-reference/hyundai.csv" aria-label="Hyundai CSV">CSV</a></li>
+          <li><a href="https://www.dasherfilter.com/products/oe-reference-catalogue/ford/">Ford</a> <a href="https://www.dasherfilter.com/resources/oe-reference/ford.csv" aria-label="Ford CSV">CSV</a></li>
+          <li><a href="https://www.dasherfilter.com/products/oe-reference-catalogue/honda/">Honda</a> <a href="https://www.dasherfilter.com/resources/oe-reference/honda.csv" aria-label="Honda CSV">CSV</a></li>
+          <li><a href="https://www.dasherfilter.com/products/oe-reference-catalogue/nissan/">Nissan</a> <a href="https://www.dasherfilter.com/resources/oe-reference/nissan.csv" aria-label="Nissan CSV">CSV</a></li>
+          <li><a href="https://www.dasherfilter.com/products/oe-reference-catalogue/kia/">Kia</a> <a href="https://www.dasherfilter.com/resources/oe-reference/kia.csv" aria-label="Kia CSV">CSV</a></li>
+          <li><a href="https://www.dasherfilter.com/products/oe-reference-catalogue/jeep/">Jeep</a> <a href="https://www.dasherfilter.com/resources/oe-reference/jeep.csv" aria-label="Jeep CSV">CSV</a></li>
+          <li><a href="https://www.dasherfilter.com/products/oe-reference-catalogue/suzuki/">Suzuki</a> <a href="https://www.dasherfilter.com/resources/oe-reference/suzuki.csv" aria-label="Suzuki CSV">CSV</a></li>
+          <li><a href="https://www.dasherfilter.com/products/oe-reference-catalogue/porsche/">Porsche</a> <a href="https://www.dasherfilter.com/resources/oe-reference/porsche.csv" aria-label="Porsche CSV">CSV</a></li>
+          <li><a href="https://www.dasherfilter.com/products/oe-reference-catalogue/chevrolet/">Chevrolet</a> <a href="https://www.dasherfilter.com/resources/oe-reference/chevrolet.csv" aria-label="Chevrolet CSV">CSV</a></li>
+          <li><a href="https://www.dasherfilter.com/products/oe-reference-catalogue/land-rover/">Land Rover</a> <a href="https://www.dasherfilter.com/resources/oe-reference/land-rover.csv" aria-label="Land Rover CSV">CSV</a></li>
+          <li><a href="https://www.dasherfilter.com/products/oe-reference-catalogue/haval/">Haval</a> <a href="https://www.dasherfilter.com/resources/oe-reference/haval.csv" aria-label="Haval CSV">CSV</a></li>
+          <li><a href="https://www.dasherfilter.com/products/oe-reference-catalogue/changan/">Changan</a> <a href="https://www.dasherfilter.com/resources/oe-reference/changan.csv" aria-label="Changan CSV">CSV</a></li>
+          <li><a href="https://www.dasherfilter.com/products/oe-reference-catalogue/byd/">BYD</a> <a href="https://www.dasherfilter.com/resources/oe-reference/byd.csv" aria-label="BYD CSV">CSV</a></li>
+          <li><a href="https://www.dasherfilter.com/products/oe-reference-catalogue/mg/">MG</a> <a href="https://www.dasherfilter.com/resources/oe-reference/mg.csv" aria-label="MG CSV">CSV</a></li>
+          <li><a href="https://www.dasherfilter.com/products/oe-reference-catalogue/chery/">Chery</a> <a href="https://www.dasherfilter.com/resources/oe-reference/chery.csv" aria-label="Chery CSV">CSV</a></li>
+          <li><a href="https://www.dasherfilter.com/products/oe-reference-catalogue/tesla/">Tesla</a> <a href="https://www.dasherfilter.com/resources/oe-reference/tesla.csv" aria-label="Tesla CSV">CSV</a></li>
+          <li><a href="https://www.dasherfilter.com/products/oe-reference-catalogue/geely/">Geely</a> <a href="https://www.dasherfilter.com/resources/oe-reference/geely.csv" aria-label="Geely CSV">CSV</a></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <a href="https://www.dasherfilter.com/developers/">API docs &amp; widget generator</a> ?
+    <a href="https://github.com/wojimmy666-code/oe-filter-crossref">JS/Python SDK</a> ?
+    <a href="https://www.dasherfilter.com/manufacturing/">Manufacturing</a> ?
+    <a href="https://www.dasherfilter.com/private-label/">Private label</a>
+    <p>Catalogue data by <a href="https://www.dasherfilter.com/">HDASHER</a> under
+      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+      Counts from the <a href="https://www.dasherfilter.com/api/v1/catalog-summary.json">catalog summary</a>.</p>
+  </footer>
+  <script>
+    const frame = document.getElementById('lookup-frame');
+    const language = document.getElementById('language');
+    const filters = document.querySelector('.filters');
+
+    function updateLookup() {
+      const url = new URL(frame.src);
+      const query = filters.querySelector('[aria-pressed="true"]').value;
+      url.searchParams.set('lang', language.value);
+      if (query) {
+        url.searchParams.set('q', query);
+      } else {
+        url.searchParams.delete('q');
+      }
+      frame.src = url.href;
+    }
+
+    language.addEventListener('change', updateLookup);
+    filters.addEventListener('click', event => {
+      const button = event.target.closest('button');
+      if (!button || button.getAttribute('aria-pressed') === 'true') return;
+      filters.querySelector('[aria-pressed="true"]').setAttribute('aria-pressed', 'false');
+      button.setAttribute('aria-pressed', 'true');
+      updateLookup();
+    });
+
+    async function refreshCounts() {
+      try {
+        const response = await fetch('https://www.dasherfilter.com/api/v1/catalog-summary.json');
+        if (!response.ok) return;
+        const { stats, endpoints } = await response.json();
+        const datasets = [...endpoints.brands, ...endpoints.cross_reference, ...endpoints.vehicle_programs];
+        const counts = {
+          skus: stats.included_skus,
+          photos: stats.photographed_skus,
+          refs: stats.crossref_entries,
+          csvs: datasets.filter(item => item.csv_url).length,
+          // Include the summary, OpenAPI spec and SKU index.
+          json: 3 + datasets.filter(item => item.json_url).length
+        };
+        if (!Object.values(counts).every(value => Number.isSafeInteger(value) && value >= 0)) return;
+        for (const [id, count] of Object.entries(counts)) {
+          document.getElementById(id).textContent = count.toLocaleString('en-US');
+        }
+        document.getElementById('source').textContent = 'Live API';
+      } catch {
+        // Keep the snapshot visible when the API is unavailable.
+      }
+    }
+
+    refreshCounts();
+  </script>
+</body>
+</html>
