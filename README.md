@@ -113,3 +113,11 @@ OE numbers, regional service aliases, and aftermarket cross-references (such as 
 ## Licence & Attribution
 
 Released under the [MIT License](LICENSE). Published and maintained by **HDASHER** ([www.dasherfilter.com](https://www.dasherfilter.com/)).
+
+## Technical Guides & Regional Editions (HDASHER)
+
+- [BYD Atto 3, Dolphin, Seal U & Dolphin Mini Cabin Filter Size & OE Guide](https://www.dasherfilter.com/guides/byd-atto-3-dolphin-seal-u-cabin-filter-size-oe-guide/)
+- [MANN-FILTER vs MAHLE vs Private-Label Cabin Filters (B2B Sourcing Comparison)](https://www.dasherfilter.com/guides/mann-filter-vs-mahle-vs-private-label-cabin-filters/)
+- [EV HEPA vs Activated Carbon Cabin Air Filters: Pressure Drop & Selection](https://www.dasherfilter.com/guides/ev-hepa-vs-activated-carbon-cabin-filters/)
+- [448 Dedicated Photographed OE SKU Specification Pages](https://www.dasherfilter.com/products/oe-reference-catalogue/)
+- [HDASHER Edição em Português (Brasil & Portugal)](https://www.dasherfilter.com/pt/)
